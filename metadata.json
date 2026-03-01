@@ -1,0 +1,7 @@
+{
+  "name": "OmniGoal AI: Multi-Agent Football Analytics",
+  "description": "High-precision football predictive analytics platform using multi-model agentic orchestration (Claude, Gemini, Grok, OpenAI) via Model Context Protocol.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
